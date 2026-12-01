@@ -9,7 +9,7 @@ leanOptions = [
 [[require]]
 name = "HexPermGroup"
 git = "https://github.com/leanprover/hex-perm-group.git"
-rev = "v0.10.0"
+rev = "v0.11.0"
 options = { hexPermGroupNative = "false" }
 
 [[require]]
